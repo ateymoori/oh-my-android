@@ -4,6 +4,8 @@
 
 <h1 align="center">Oh My Android</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ateymoori-oh-my-android-4074e5e9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ateymoori-oh-my-android-4074e5e9)
+
 <p align="center">
   <b>Test your Android app in dark mode, big fonts, RTL and TalkBack: one click each, no adb commands.</b><br>
   A free, native ADB GUI for Mac that docks next to the Android Emulator. Works with real phones too.
